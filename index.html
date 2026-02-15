@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Лингвистика: язык как система</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body{
+    background:#1e1e2f;
+    color:#f5f5f5;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    background:#141421;
+    padding:10px;
+    text-align:center;
+    z-index:1000;
+}
+
+nav a{
+    color:#ffffff;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:500;
+    font-size:14px;
+}
+
+section{
+    padding:70px 8% 50px 8%;
+}
+
+h1{
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+h2{
+    font-size:26px;
+    margin-bottom:15px;
+    color:#ffb347;
+}
+
+p{
+    font-size:16px;
+    line-height:1.5;
+    max-width:900px;
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:20px;
+}
+
+.card{
+    background:#2c2c44;
+    padding:15px;
+    border-radius:10px;
+    flex:1 1 220px;
+    transition:0.3s;
+    font-size:14px;
+}
+
+.card:hover{
+    transform:scale(1.03);
+    background:#3a3a5f;
+}
+
+ul{
+    margin-top:10px;
+    margin-left:20px;
+}
+
+button{
+    margin-top:15px;
+    padding:8px 15px;
+    border:none;
+    border-radius:8px;
+    background:#ff7b00;
+    color:white;
+    font-size:14px;
+    cursor:pointer;
+}
+
+.quiz{
+    margin-top:15px;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#111;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Главная</a>
+<a href="#about">О науке</a>
+<a href="#branches">Разделы</a>
+<a href="#tech">Технологии</a>
+<a href="#courses">Курсы</a>
+<a href="#quiz">Тест</a>
+</nav>
+
+<section id="home">
+<h1>Лингвистика: язык как система</h1>
+<p>
+Лингвистика — наука о языке, его структуре, функциях и развитии. 
+Язык является сложной знаковой системой, отражающей мышление человека и культуру общества.
+</p>
+</section>
+
+<section id="about">
+<h2>Что изучает лингвистика?</h2>
+<p>
+Современная лингвистика исследует устройство языка на разных уровнях: 
+от звуков до текста и дискурса. Значительный вклад в развитие науки внесли 
+Фердинанд де Соссюр (структурная лингвистика) и Ноам Хомский (генеративная грамматика).
+</p>
+</section>
+
+<section id="branches">
+<h2>Основные разделы</h2>
+<div class="card-container">
+<div class="card">
+<strong>Фонетика</strong>
+<p>Изучает звуки речи и их акустические свойства.</p>
+</div>
+
+<div class="card">
+<strong>Морфология</strong>
+<p>Изучает строение слов и формы.</p>
+</div>
+
+<div class="card">
+<strong>Синтаксис</strong>
+<p>Исследует построение предложений.</p>
+</div>
+
+<div class="card">
+<strong>Семантика</strong>
+<p>Анализирует значение языковых единиц.</p>
+</div>
+
+<div class="card">
+<strong>Социолингвистика</strong>
+<p>Изучает связь языка и общества.</p>
+</div>
+</div>
+</section>
+
+<section id="tech">
+<h2>Язык и технологии</h2>
+<p>
+Лингвистика активно применяется в машинном переводе, системах распознавания речи 
+и обработке естественного языка (NLP). Нейросети способны анализировать тексты 
+и генерировать осмысленные ответы.
+</p>
+</section>
+
+<section id="courses">
+<h2>Бесплатные онлайн-курсы по лингвистике</h2>
+
+<p>Изучать лингвистику можно дистанционно на бесплатных образовательных платформах:</p>
+
+<ul>
+<li><strong>Stepik</strong> — курсы по общему языкознанию, фонетике, NLP.</li>
+<li><strong>Открытое образование</strong> — университетские курсы по филологии.</li>
+<li><strong>Coursera</strong> — базовые курсы по теории языка (частично бесплатно).</li>
+<li><strong>YouTube-лекции университетов</strong> — открытые записи лекций.</li>
+</ul>
+
+<p>
+Онлайн-образование позволяет расширять профессиональные знания и 
+развивать навыки анализа языка.
+</p>
+</section>
+
+<section id="quiz">
+<h2>Мини-тест</h2>
+<p>Какой раздел лингвистики изучает звуки речи?</p>
+<div class="quiz">
+<button onclick="checkAnswer('a')">Морфология</button>
+<button onclick="checkAnswer('b')">Фонетика</button>
+<button onclick="checkAnswer('c')">Синтаксис</button>
+<p id="result"></p>
+</div>
+</section>
+
+<footer>
+<p>Автор проекта: Ковалева Екатерина</p>
+</footer>
+
+<script>
+function checkAnswer(answer){
+    if(answer === 'b'){
+        document.getElementById("result").innerHTML = "✅ Верно! Фонетика изучает звуки речи.";
+    } else {
+        document.getElementById("result").innerHTML = "❌ Неверно. Попробуйте снова.";
+    }
+}
+</script>
+
+</body>
+</html>
